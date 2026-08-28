@@ -1,11 +1,9 @@
 # type-challenges - my solutions
 
 My worked solutions to [type-challenges](https://github.com/type-challenges/type-challenges),
-the TypeScript type-system challenge collection (MIT). 20 challenges solved
-(13 easy, 6 medium, plus the warm-up), originally
-committed on [my fork](https://github.com/ViktorSoroka07/type-challenges) in April 2025 and
-extracted here so the solutions stand on their own - one file per challenge, each linking
-back to the original problem.
+the TypeScript type-system challenge collection (MIT). 20 challenges solved in
+April 2025 (13 easy, 6 medium, plus the warm-up), collected here so they stand on
+their own - one file per challenge, each linking back to the original problem.
 
 The challenge statements and test suites belong to the upstream project; only the
 solutions here are mine. To try a challenge yourself, use the playground links on the
